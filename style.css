@@ -72,6 +72,15 @@ nav li ul a{white-space:nowrap}
 .festtyper strong{font:600 1.9rem var(--head);letter-spacing:.04em;text-transform:uppercase}
 .festtyper span{color:var(--muted);font-size:1rem}
 .festtyper em{font:500 .82rem var(--head);font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--brown);margin-top:.5rem}
+.offer{margin:0 0 1rem}
+.offer .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;background:var(--bronze);color:var(--esp);padding:.9rem 1.25rem;margin-top:1rem;max-width:calc(1180px - 2.5rem);width:calc(100% - 2.5rem)}
+.offer p{margin:0}
+.offer a{color:var(--esp);font-weight:700}
+.offer .tag{font:700 .85rem var(--head);letter-spacing:.14em;text-transform:uppercase;background:var(--esp);color:var(--bronze2);padding:.2rem .7rem}
+.price{font:600 1.6rem var(--head);text-transform:uppercase}
+.price strong{color:var(--brown)}
+.price span{font:400 1rem var(--body);text-transform:none;color:var(--muted)}
+.note{background:var(--grey);border-left:4px solid var(--bronze);padding:.7rem 1rem}
 .facts{background:var(--esp);color:#fff;text-align:center;padding:clamp(2.5rem,5vw,5rem) 0}
 .facts h2{margin:0 0 2rem;font-weight:700;font-size:clamp(1.8rem,3.6vw,2.6rem);text-transform:uppercase}
 .fact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.8rem;max-width:1000px;margin:0 auto}
